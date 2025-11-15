@@ -1,3 +1,5 @@
+![Quickfire Gettinug Started](https://quickfireams.com/images/github/settings.png)
+
 This overview stitches together the four projects that ship in the main solution and highlights the services/components you will see referenced throughout the wiki.
 
 ## Solution Layout
