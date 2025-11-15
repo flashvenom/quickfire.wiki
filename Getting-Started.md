@@ -1,16 +1,17 @@
-![Homepage](https://quickfireams.com/images/github/tasks-small.png)
+![Quickfire Gettinug Started](https://quickfireams.com/images/github/policies-short-2.png)
 Use this guide when cloning the wiki into the `quickfire.wiki.git` repo or when onboarding a new machine. It mirrors the setup that `README.md` documents but adds the wiki-specific context.
 
 ## Prerequisites
 - **.NET SDK 9.0.100+** with ASP.NET, EF Core, and MAUI workloads (`dotnet workload install maui blazor wasm-tools`)
 - **Node/WebView2** – WebView2 runtime is required for the MAUI desktop shell
-- **SQL Server LocalDB** *or* SQLite (set via `DEFAULTCONNECTION` or skip for local SQLite)
-- **Syncfusion License** – register at syncfusion.com and keep the license string handy
+- **SQL Server 2025 (preferred for vector search)** *or* SQLite (set via `DEFAULTCONNECTION` or skip for local SQLite)
+- **Syncfusion License** – register for a free open source license at syncfusion.com and keep the license string handy
 - **OpenAI + Qdrant access** – `OPENAI` API key is required for OpenAIAgent/OpenAIPro, Qdrant URL/API key optional but recommended for embeddings
-- **RingCentral / ePayPolicy / DocuSign credentials** (optional) entered later through the Integration Settings pages
+- **RingCentral / ePayPolicy / DocuSign / Microsoft Graph / Azure Document Intelligence / LLMWhisperer credentials** (optional) entered later through the Integration Settings pages
+- **Connection String To Your External Database** (optional) - for integration of certificate requests, web chat and other client portal functions.
 
 ## Environment Variables / .env
-Create an `.env` next to `Surefire.sln`:
+The desktop app has a configuration screen or just create an `.env` next to `Surefire.sln`:
 
 ```
 DEFAULTCONNECTION=Server=.;Database=Quickfire;Trusted_Connection=True;TrustServerCertificate=true;
@@ -18,18 +19,18 @@ OPENAI=sk-...
 SYNCFUSION=YOUR-LICENSE
 QDRANT_BASE_URL=http://localhost:6333/
 QDRANT_API_KEY=local-dev
-SUREFIRE_DATA_DIRECTORY=C:\SurefireData (optional desktop storage)
-SUREFIRE_SEED_DEMO=true (optional demo data on first run)
+QUICKFIRE_DATA_DIRECTORY=C:\QuickfireData(optional desktop storage)
+QUICKFIRE_SEED_DEMO=true (optional demo data on first run)
 ```
 
 > The app will fall back to SQLite (`Data/MigrationsLocal`) when `DEFAULTCONNECTION` is empty.
 
 ## Clone + Restore
 ```bash
-git clone https://github.com/flashvenom/surefire.git
-cd surefire
+git clone https://github.com/flashvenom/quickfire.git
+cd quickfire
 # Restore solution
-dotnet restore Surefire.sln
+dotnet restore Quickfire.sln
 ```
 
 ## Database
