@@ -5,7 +5,7 @@ This page captures the high-level product plan so the public wiki stays aligned 
 ## Now → December 2025 (ALPHA polish)
 - **Blastmail desktop mode** – ensure `/Domain/Blastmail/Pages/Outreach.razor` gracefully degrades when the background service is disabled; add inline warnings/limits
 - **Login resiliency** – harden login/logout components so stale cookies are cleared automatically (`Domain/Account/*`)
-- **Attachments** – streamline Epic JSON storage, simplify metadata, re-enable combined Surefire + Epic attachment browser
+- **Attachments** – streamline Epic JSON storage, simplify metadata, re-enable combined Quickfire + Epic attachment browser
 - **Accounting UX** – remove placeholder dashes, improve settlement checklist instructions, sticky checklist area, and add carrier payment proof upload to `SettlementScreen`
 - **Renewal tasks refresh** – update Master Task templates (Request/Attach tasks for loss runs, better goal dates) and hook up "Request Update" + "Email Underwriter" agent buttons
 - **AI UX** – add thumbs up/down feedback, improve streaming UX, and let AI tasks run as background operations so the UI stays responsive

@@ -1,25 +1,42 @@
-# quWiki
-
-Quickfire is an insurance AMS built for P&C teams, independent agencies, wholesalers, and brokers. It’s designed to seamlessly integrate third-party APIs, support customizable workflows, and provide agentic AI tools that streamline both renewals and new business. Quickfire delivers true desktop-grade speed on the blazing-fast Blazor framework—whether you deploy in the cloud for easy access or run it locally for maximum security and peace of mind.
+# quWikifire - Quickfire AMS Wiki
 
 ![Quickfire](https://quickfireams.com/images/github/home-small.png)
 
-## Jump In
-- [[Getting-Started]] – prerequisites, environment variables, and the quick `dotnet` loop
-- [[System-Architecture]] – solution layout, runtime modes, and how the desktop, gateway, and tray apps coordinate
-- [[Release-Notes]] – what shipped in v1.0.1-alpha and prior builds (kept in lockstep with `README.md`)
-- [[features/Homepage|Feature pages]] – walkthroughs for Homepage, Clients, Attachments, Forms, Integrations, Interface, Proposals, and Renewals
-- [[agents/OpenAIPro-and-Agent-Stack|Agent stack]] – OpenAIAgent + OpenAIPro design, prompts, task agents, and roadmap
-- [[reference/Binding-Events|Reference]] – UI binding recipes, dropdown/style guides, product types, renewal data share, and desktop build steps
+Quickfire is an insurance AMS built for P&C teams, independent agencies, wholesalers, and brokers. It keeps renewals and new business in one workflow, with desktop-grade speed on Blazor and flexible deployment (cloud or local).
 
-## Quick Links
-- Feature Deep Dives: [[features/Homepage|Homepage]], [[features/Clients|Clients]], [[features/Renewals-and-Submissions|Renewals]], [[features/Proposals-and-Proposler|Proposler]], [[features/Integrations|Integrations]]
-- AI & Automations: [[agents/OpenAIPro-and-Agent-Stack|OpenAIPro]], [[agents/Agent-Prompts|Prompt library]], [[agents/Database-Debug-Guide|Database debug toolkit]], [[agents/Roadmap|Roadmap]]
-- Reference & Guides: [[reference/Binding-Events|Binding events]], [[reference/Dropdowns|Dropdowns]], [[reference/Feature-Map|Feature map]], [[reference/Product-Types|Product types]], [[reference/Renewal-Data-Share|Renewal data share]], [[guides/Desktop-Builds|Desktop builds]]
+This wiki tracks the product surface, integrations, and system behavior so you can move between docs and code quickly.
 
-## Need Help Fast?
-- **Ctrl/Cmd+K** in GitHub wiki jumps between pages
-- Each page cites the owning files (e.g., `src/Quickfire.Blazor/Domain/Clients/Pages/Clients.razor`) so you can open code beside the doc
-- Issues/ideas? See [[agents/Roadmap|Roadmap & backlog]] before opening a ticket so we avoid re-work
+---
 
-_Last updated: 2025-11-14_
+## Why Quickfire
+- **360-degree account workflow** - clients, renewals, forms, accounting, calls, mail, and documents share one stateful UI.
+- **Agent-ready automation** - intent detection, SmartPaste, Proposler data shaping, and navigation agents run on the same stack.
+- **Desktop-speed delivery** - MAUI shell, Windows tray controller, and gateway webhooks keep Outlook, DocuSign, and phones in sync.
+- **Ops-managed integrations** - API credentials, paylinks, carrier logins, and feature toggles live in the DB.
+
+---
+
+## Start here
+- [[Homepage]] - the daily control center for tasks, priorities, and workflows.
+- [[Interface]] - global navigation, FireSearch, agents, and UI shell behavior.
+- [[Settings|Profile & Settings]] - users, preferences, templates, tasks, and system settings.
+- [[features/Clients|Clients]] - the 360-degree account hub and activity surface.
+- [[features/Renewals|Renewals]] - renewal workflows, tasks, submissions, and proposals.
+- [[reference/Release-Notes|Release notes]] - what shipped and when.
+
+---
+
+## Explore by area
+- **Features**: [[features/Accounting|Accounting]], [[features/Carriers|Carriers]], [[features/Chat|Chat]], [[features/Forms|Forms]], [[features/Marketing|Marketing]], [[features/Utilities|Utilities]]
+- **Agents & AI**: [[agents/Custom-User-Agents-Intro|Custom agents]], [[integrations/OpenAI|OpenAI]], [[agents/Roadmap|Roadmap]]
+- **Integrations**: [[integrations/Applied-Epic|Applied Epic]], [[integrations/DocuSign|DocuSign]], [[integrations/ePayPolicy|ePayPolicy]], [[integrations/Microsoft Graph|Microsoft Graph]], [[integrations/RingCentral-and-OfficeAtHand|RingCentral & OfficeAtHand]]
+- **Reference**: [[reference/Default-Product-Types|Default product types]], [[reference/Desktop-and-Interop|Desktop & interop]]
+
+---
+
+## Need help fast?
+- Use **Ctrl/Cmd+K** in the GitHub wiki to jump between pages.
+- Each page cites the owning files (for example, `src/Quickfire.Blazor/Domain/Clients/Pages/Clients.razor`) so you can open code beside the doc.
+- Before opening a ticket, check [[agents/Roadmap|Roadmap & backlog]] to avoid duplicate work.
+
+_Last updated: 2025-12-27_
