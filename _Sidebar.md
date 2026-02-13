@@ -24,6 +24,7 @@
   * [OpenAI](OpenAI)
   * [RingCentral & OfficeAtHand](RingCentral-and-OfficeAtHand)
 * **Reference**
+  * [Clean Install](Clean-Install)
   * [Release Notes](Release-Notes)
   * [Default Product Types](Default-Product-Types)
   * [Desktop & Interop](Desktop-and-Interop)
